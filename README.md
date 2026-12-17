@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://raw.githubusercontent.com/Stardust-and-Space/.github/main/assets/logo/stardust-and-space.svg" width="140" alt="Stardust & Space logo: a ringed planet among stars">
+<img src="https://raw.githubusercontent.com/Stardust-and-Space/.github/main/assets/logo/stardust-and-space.png" width="140" alt="Stardust & Space logo: a ringed planet among stars">
  
 # Stardust & Space 🌌 Open-Source Astronomy and Space Science
  
