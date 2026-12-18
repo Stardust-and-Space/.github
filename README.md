@@ -1,44 +1,35 @@
 <div align="center">
  
 <img src="https://raw.githubusercontent.com/Stardust-and-Space/.github/main/assets/logo/stardust-and-space.jpg" width="140" alt="Stardust & Space logo: a ringed planet among stars">
- 
-# Stardust & Space 🌌 Open-Source Astronomy and Space Science
- 
+
 **For the love of all things space.**
- 
-[Contribute](https://github.com/Stardust-and-Space/.github/blob/main/CONTRIBUTING.md) · [Pitch research](https://github.com/Stardust-and-Space/.github/issues/new/choose) · [Say hello](https://github.com/orgs/Stardust-and-Space/discussions) · [Get help](https://github.com/Stardust-and-Space/.github/blob/main/SUPPORT.md)
- 
-<img src="https://raw.githubusercontent.com/Stardust-and-Space/.github/main/assets/banners/cosmic-cliffs.jpg" width="100%" alt="James Webb Space Telescope image of the Cosmic Cliffs, a star-forming region in the Carina Nebula">
- 
-</div>
- 
-## Hello, fellow piece of the universe 👋
- 
-The calcium in your bones and the iron in your blood were forged inside stars. So in a way, studying space is just reading the family history.
- 
-**Stardust & Space** is an open, community-driven organization for **astronomy, astrophysics and space science**. Picture a space clubhouse, a creative science collective and an unofficial space exploration agency sharing one very messy desk.
- 
-We research, learn, experiment, build and share. Some projects are serious investigations. Some begin with “what if we turned this pulsar into music?”
- 
-## 🔭 What we explore
- 
-| Orbit | What happens there |
-|---|---|
-| 🔭 Research | Independent astronomy and astrophysics investigations |
-| 🧑‍💻 Software | Open-source astronomy tools and Python libraries |
-| 🌌 Visuals | Interactive space simulations, celestial maps and data visualizations |
-| 🪐 Deep space | Stars, planets, galaxies and exoplanets |
-| 📚 Knowledge | Astronomy books, articles and educational resources |
-| 🚀 Wild ideas | Experiments that don’t fit neatly anywhere else |
- 
-## ✨ How we travel
- 
-Open by default. Kind always. Honest about uncertainty. A negative result is still a result, and “I don’t know yet” is where the good stuff starts.
- 
+
+# Stardust & Space: Community Hub
+
+This is mission control for the [Stardust & Space](https://github.com/Stardust-and-Space) open-source astronomy organization. No telescopes are stored here, only the shared rules, templates and artwork that keep our space science projects flying in formation.
+
 <div align="center">
- 
-**One organization. Countless curiosities. An entire universe to explore.**
- 
-<sub>Image and animation credits: <a href="https://github.com/Stardust-and-Space/.github/blob/main/assets/CREDITS.md">CREDITS</a></sub>
- 
+<img src="assets/banners/pillars-of-creation.jpg" width="100%" alt="The Pillars of Creation in the Eagle Nebula, seen in infrared by the James Webb Space Telescope">
 </div>
+
+Those towers of gas and dust are about 6,500 light-years away, and new stars are forming inside them. Good projects start much the same way: a cloud of loose ideas and a bit of gravity.
+
+## Star chart
+
+| File | Why you’d open it |
+|---|---|
+| [Organization profile](profile/README.md) | The front door of Stardust & Space |
+| [Contributing guide](CONTRIBUTING.md) | How to help with code, research, writing or design |
+| [Code of conduct](CODE_OF_CONDUCT.md) | How we treat each other |
+| [Support](SUPPORT.md) | Where to ask questions |
+| [Security](SECURITY.md) | How to report a vulnerability privately |
+| [Credits](assets/CREDITS.md) | Who captured the pictures |
+
+## Quick questions
+
+**Can a beginner contribute to astronomy open source?** Yes. Fix a sentence, test a notebook, sketch an illustration or explain something you just learned.
+
+**Do I need to know Python?** No. Much of our work is writing, design, research and teaching.
+
+**Can I start my own space project?** Please do. Open a [research proposal](https://github.com/Stardust-and-Space/.github/issues/new/choose) and tell us what you’re wondering about.
+
