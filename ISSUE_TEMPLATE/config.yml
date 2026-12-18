@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: "Ask a question or share an idea"
+    url: https://github.com/orgs/Stardust-and-Space/discussions
+    about: Join the conversation in Discussions
+  - name: "Report a security problem"
+    url: https://github.com/Stardust-and-Space/.github/blob/main/SECURITY.md
+    about: Please report vulnerabilities privately

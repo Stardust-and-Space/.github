@@ -1,0 +1,39 @@
+name: "Research proposal"
+description: Pitch an astronomy or space science investigation
+title: "[Research]: "
+labels: ["research"]
+body:
+  - type: markdown
+    attributes:
+      value: "Every discovery starts with someone saying “huh, that’s odd.” What’s your odd thing?"
+  - type: textarea
+    id: question
+    attributes:
+      label: Research question
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why is it interesting?
+    validations:
+      required: true
+  - type: textarea
+    id: data
+    attributes:
+      label: Data and methods
+      description: "For example Gaia, MAST or the NASA Exoplanet Archive. “Not sure yet” is fine."
+  - type: textarea
+    id: refs
+    attributes:
+      label: Papers or links you’ve found
+  - type: dropdown
+    id: level
+    attributes:
+      label: Type of project
+      options:
+        - Serious investigation
+        - Learning exercise
+        - Creative experiment
+    validations:
+      required: true
