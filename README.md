@@ -9,7 +9,7 @@
 This is mission control for the [Stardust & Space](https://github.com/Stardust-and-Space) open-source astronomy organization. No telescopes are stored here, only the shared rules, templates and artwork that keep our space science projects flying in formation.
 
 <div align="center">
-<img src="assets/banners/pillars-of-creation.jpg" width="100%" alt="The Pillars of Creation in the Eagle Nebula, seen in infrared by the James Webb Space Telescope">
+<img src="assets/banners/pillars-of-creation.jpeg" width="100%" alt="The Pillars of Creation in the Eagle Nebula, seen in infrared by the James Webb Space Telescope">
 </div>
 
 Those towers of gas and dust are about 6,500 light-years away, and new stars are forming inside them. Good projects start much the same way: a cloud of loose ideas and a bit of gravity.
